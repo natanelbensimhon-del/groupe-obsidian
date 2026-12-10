@@ -100,6 +100,14 @@ export const PAC_REALISATIONS: PacRealisation[] = [
     featured: true,
   },
   {
+    title: "PAC Atlantic Alféa M",
+    caption: "Module hydraulique Alféa, ballon d'eau chaude et vase d'expansion, réseau calorifugé en chaufferie.",
+    brand: "Atlantic",
+    src: "/realisations/pac/atlantic-alfea-m.mp4",
+    poster: "/realisations/pac/atlantic-alfea-m-poster.jpg",
+    video: true,
+  },
+  {
     title: "PAC York 30 kW",
     caption: "Visite d'un chantier : groupe extérieur posé sur dalle béton.",
     brand: "York",
