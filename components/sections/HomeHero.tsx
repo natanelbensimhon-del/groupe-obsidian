@@ -73,7 +73,7 @@ export function HomeHero() {
           </motion.div>
 
           {/* Réalisations — visibles dès l'arrivée */}
-          <motion.div variants={item} className="mx-auto mt-10 max-w-2xl">
+          <motion.div variants={item} className="mx-auto mt-10 max-w-4xl">
             <RealisationsTeaser />
           </motion.div>
         </motion.div>
