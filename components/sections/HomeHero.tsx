@@ -4,6 +4,7 @@ import Link from "next/link";
 import { motion } from "framer-motion";
 import { PuzzleHero } from "@/components/puzzle/PuzzleHero";
 import { ProfileSelector } from "@/components/sections/ProfileSelector";
+import { RealisationsTeaser } from "@/components/sections/RealisationsTeaser";
 
 const container = {
   hidden: {},
@@ -69,6 +70,11 @@ export function HomeHero() {
             <Link href="/pompe-a-chaleur" className="btn-ghost" data-cursor="hover">
               Pompe à chaleur air/eau
             </Link>
+          </motion.div>
+
+          {/* Réalisations — visibles dès l'arrivée */}
+          <motion.div variants={item} className="mx-auto mt-10 max-w-2xl">
+            <RealisationsTeaser />
           </motion.div>
         </motion.div>
 

@@ -69,6 +69,7 @@ export const NAV: NavItem[] = [
 // Deux portes d'entrée : l'activité du groupe d'un côté, la boutique de
 // l'autre. Le détail des pôles est accessible depuis la page « Le Groupe ».
 export const PRIMARY_NAV: NavItem[] = [
+  { label: "Réalisations", href: "/realisations" },
   { label: "Le Groupe", href: "/le-groupe" },
   { label: "Boutique", href: "/boutique" },
 ];
