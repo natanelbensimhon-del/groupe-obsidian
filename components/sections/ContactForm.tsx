@@ -8,6 +8,7 @@ type Status = "idle" | "loading" | "success" | "error";
 const PROJECT_TYPES = [
   "Pompe à chaleur air/eau",
   "Climatisation résidentielle",
+  "Isolation thermique par l'extérieur (ITE)",
   "Isolation / rénovation de maison",
   "Rénovation énergétique tertiaire",
   "Optimisation CEE",
@@ -56,6 +57,16 @@ export function ContactForm() {
         sessionStorage.removeItem("obsidian_devis");
       }
     } catch {}
+  }, []);
+
+  // Préremplissage du type de projet depuis les boutons « Je souhaite un devis ».
+  useEffect(() => {
+    const onType = (e: Event) => {
+      const t = (e as CustomEvent<string>).detail;
+      if (typeRef.current && PROJECT_TYPES.includes(t)) typeRef.current.value = t;
+    };
+    window.addEventListener("obsidian:type-projet", onType);
+    return () => window.removeEventListener("obsidian:type-projet", onType);
   }, []);
 
   async function onSubmit(e: React.FormEvent<HTMLFormElement>) {

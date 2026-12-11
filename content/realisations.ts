@@ -162,3 +162,28 @@ export const PAC_REALISATIONS: PacRealisation[] = [
     src: "/realisations/pac/monobloc-terrasse.jpg",
   },
 ];
+
+// Réalisations isolation thermique par l'extérieur (ITE) — /public/realisations/ite/.
+export const ITE_REALISATIONS: PacRealisation[] = [
+  {
+    title: "ITE sous enduit – maison individuelle",
+    caption: "Façades isolées par l'extérieur et enduit de finition : tour du chantier terminé.",
+    brand: "Isolation par l'extérieur",
+    src: "/realisations/ite/ite-facade-enduit.mp4",
+    poster: "/realisations/ite/ite-facade-enduit-poster.jpg",
+    video: true,
+    featured: true,
+  },
+  {
+    title: "Retours d'isolant en tableaux",
+    caption: "Tableaux de fenêtre isolés et enduits, volets reposés.",
+    brand: "Finitions",
+    src: "/realisations/ite/ite-volet-tableau.jpg",
+  },
+  {
+    title: "Appuis de fenêtres protégés",
+    caption: "Bavettes de protection des appuis posées sur l'isolant.",
+    brand: "Points singuliers",
+    src: "/realisations/ite/ite-appui-fenetre.jpg",
+  },
+];
